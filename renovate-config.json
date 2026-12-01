@@ -18,6 +18,10 @@
   "lockFileMaintenance": {
     "dependencyDashboardApproval": false
   },
+  "gomod": {
+    "description": "Update and tidy Go modules under examples, test and tests directories too, which config:recommended ignores. Such a module often replaces the repository's root module with a relative path, so when an update moves a requirement in the root go.mod, the nested go.mod goes stale and go mod tidy and golangci-lint fail on it. Vendored modules, node_modules and Go testdata fixtures stay ignored.",
+    "ignorePaths": ["**/node_modules/**", "**/vendor/**", "**/testdata/**"]
+  },
   "packageRules": [
     {
       "description": "Group every Go module minor update in a repository into one pull request, so the dashboard asks for one approval per repository instead of one per module.",
@@ -78,7 +82,7 @@
       "dependencyDashboardApproval": false
     },
     {
-      "description": "Run go mod tidy after a Go module update, so go.sum gains the hashes the new versions need and loses the ones nothing uses.",
+      "description": "Run go mod tidy after a Go module update, so go.sum gains the hashes the new versions need and loses the ones nothing uses. It runs in every go.mod Renovate updates, nested modules included.",
       "matchManagers": ["gomod"],
       "postUpdateOptions": ["gomodTidy"]
     },
