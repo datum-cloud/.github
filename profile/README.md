@@ -46,4 +46,4 @@ If you choose to contribute to any of our projects, we would love to work with y
 
 - Follow [us on LinkedIn](https://www.linkedin.com/company/datum-cloud/).
 - Read and subscribe to the [Datum blog](https://www.datum.net/blog/).
-- For general discussions, join us on [Discord](https://link.datum.net/discord) or in [GitHub Discussions](https://link.datum.net/discussions).
+- For general discussions, join us on [Discord](https://link.datum.net/discord).
