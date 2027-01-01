@@ -9,7 +9,8 @@ By taking part, you agree to follow our [Code of Conduct](https://github.com/dat
 Search the repository's open and closed issues and pull requests first. Someone may have already reported the problem, be working on it, or have explained why we chose a different approach.
 
 - **Found an existing issue?** Add what you know, and comment if you'd like to work on it.
-- **Have a question or an early idea?** Start a [GitHub Discussion](https://github.com/orgs/datum-cloud/discussions) or ask on [Discord](https://link.datum.net/discord).
+- **Have a question?** Ask on [Discord](https://link.datum.net/discord).
+- **Have an early idea?** Open an [enhancement issue](https://github.com/datum-cloud/enhancements/issues), or talk it through on Discord first.
 - **Found a security vulnerability?** Don't open a public issue. Follow our [security policy](https://github.com/datum-cloud/.github/blob/main/SECURITY.md).
 
 ## When to open an issue
@@ -64,5 +65,5 @@ The CLA is based on the [Apache Individual Contributor License Agreement v2.2](h
 ## Get help
 
 - Chat with us on [Discord](https://link.datum.net/discord).
-- Start a [GitHub Discussion](https://github.com/orgs/datum-cloud/discussions).
+- Suggest a feature in an [enhancement issue](https://github.com/datum-cloud/enhancements/issues).
 - Email [support@datum.net](mailto:support@datum.net).
