@@ -6,44 +6,38 @@
 
 ## 💡 Vision & mission
 
-Datum is building the world’s first open network cloud — a neutral place where [Alt Clouds](https://link.datum.net/alt-clouds), tech incumbents, and digital leaders can programmatically interact with their unique ecosystem. Run workloads on our global infrastructure, in any of the public clouds, or on your private infrastructure, then leverage Datum’s global “fast path” network to deterministically route and observe traffic, privately connect with partners, and interact with customers. 
+Datum is an open network cloud for AI companies and the [alt clouds](https://link.datum.net/alt-clouds) that serve them. Run and connect workloads on our global infrastructure, privately reach the clouds and partners you depend on, or work with us on single-tenant [dedicated cloud](https://www.datum.net/dedicated-cloud/) infrastructure.
 
-- **Mission**: To help 1k new clouds thrive in the AI era by unlocking "internet superpowers" for every builder
+- **Mission**: To help 1k new clouds thrive in the AI era by unlocking "internet superpowers" for every builder.
 - **Vision**: To be the most trusted way for digital ecosystems to interact, with millions of intelligent connections to prove it.
 
-Datum has a strong belief in transparency and building developer trust. Core components are released under the [AGPLv3 license](https://www.gnu.org/licenses/agpl-3.0.html), giving users full visibility and audit capability, the ability to adapt and self-host if needed, and long-term confidence without vendor lock-in.
+We believe in transparency and earning developer trust. Core components are released under the [AGPLv3 license](https://www.gnu.org/licenses/agpl-3.0.html), so you can read, audit, adapt, and self-host them. Some tools, such as `datumctl`, use Apache 2.0. Check each repository for its license.
 
----
+## 🧭 Who it's for
 
-## 🧭 Why lean in to Datum?
+- **Alt clouds** that need a global network without building their own network and network team.
+- **Software companies** that want to embed networking and private connectivity in their product.
+- **Enterprises** that need to manage routing, security, privacy, and cost across many providers.
 
-Great question! You should chat with us if you're an...
+## 👀 Our main projects
 
-- **Alt cloud provider** that needs networking superpowers to service customers without building your own network and network teams. 
-- **ISV or SaaS provider** that wants to embed capabilities in your offerings to accelerate adoption, meet commercial requirements, etc. 
-- **Enterprise customer** that needs telco-style capabilities to manage diverse connectivity for routing, security, privacy and cost issues.
+- **[Datum Cloud](https://github.com/datum-cloud/datum)** is our open network cloud. Key components include:
+  - [galactic](https://github.com/datum-cloud/galactic): SRv6 networking for multi-cloud VPCs
+  - [network-services-operator](https://github.com/datum-cloud/network-services-operator): network APIs and controllers
+  - [compute](https://github.com/datum-cloud/compute): workload and instance APIs and controllers
+  - [connect](https://github.com/datum-cloud/connect): join a device to your project's VPC networks
+  - [datumctl](https://github.com/datum-cloud/datumctl): the command-line interface
+- **[Milo](https://github.com/milo-os)** is an open source business operating system that helps you run and grow your alt cloud. It has its own GitHub organization.
 
-| Challenge | How Datum Helps |
-|----------|------------------|
-| Connecting with clouds, partners, and customers globally | Datum acts as your connective tissue — one API, many ecosystems |
-| Managing network complexity and interconnect | Use our fast path network and routing policies |
-| Creating private, secure partner experiences | Build virtual “meet-me” environments with identity-aware routing |
-| Observing and managing policy across providers | Inject policy, visibility, and control without building from scratch |
-| Building AI-native workflows that reason about infrastructure | Agent-friendly, programmatic interfaces make this native |
+## 🚀 Try it and follow along
 
-If you'd like to learn more, please visit [our website](https://www.datum.net). 
+- [Sign up for Datum Cloud](https://cloud.datum.net) and read the [docs](https://www.datum.net/docs/).
+- See what's next on the [roadmap](https://www.datum.net/roadmap/), and comment on planned work in [enhancements](https://github.com/datum-cloud/enhancements/issues).
+- See what shipped in the [changelog](https://www.datum.net/changelog/), or browse our monthly [releases](https://www.datum.net/releases/).
 
-## :eyes: Our main projects
+## 👋 Get involved
 
-We're currently investing in two main areas:
-
-- [Datum Cloud](https://github.com/datum-cloud/datum) is an open network cloud that you can run anywhere, backed by open source.
-- [Milo](https://github.com/datum-cloud/milo) is an open source business OS that helps you grow and scale your Alt Cloud.
-
-## :wave: Get involved
-
-If you choose to contribute to any of our projects, we would love to work with you to ensure a great experience.
-
-- Follow [us on LinkedIn](https://www.linkedin.com/company/datum-cloud/).
-- Read and subscribe to the [Datum blog](https://www.datum.net/blog/).
-- For general discussions, join us on [Discord](https://link.datum.net/discord) or in [GitHub Discussions](https://link.datum.net/discussions).
+- **Contribute:** Start with our [contributing guide](https://github.com/datum-cloud/.github/blob/main/CONTRIBUTING.md). [How we build](https://github.com/datum-cloud/.github/blob/main/DEVELOPMENT.md) covers design, testing, and releases.
+- **Talk to us:** Join [Discord](https://link.datum.net/discord) or start a [GitHub Discussion](https://github.com/orgs/datum-cloud/discussions).
+- **Report a vulnerability:** Follow our [security policy](https://github.com/datum-cloud/.github/blob/main/SECURITY.md).
+- **Keep up:** Read the [blog](https://www.datum.net/blog/), browse our public [handbook](https://www.datum.net/handbook), or follow us on [LinkedIn](https://www.linkedin.com/company/datum-cloud/).
